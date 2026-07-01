@@ -36,7 +36,7 @@
 
 Vous souhaitez suivre nos lancements ou échanger avec l'équipe ?
 
-*   💬 **Discord** : [Rejoindre notre communauté](https://discord.gg/votre_invitation) *(Remplace par ton lien !)*
+*   💬 **Discord** : [Rejoindre notre communauté](https://discord.gg/votre_invitation) *(Ne marche pas)*
 *   🌐 **Site Web** : [mrsqtech.fr](https://mrsqtech.fr)
 
 ---
